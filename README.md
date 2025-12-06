@@ -2,7 +2,7 @@
 
 **rofi-moji** - Emoji selector using rofi
 
-A simple, fast emoji picker using rofi for Wayland/X11.
+A simple, fast emoji picker using rofi for Wayland.
 
 ## Features
 

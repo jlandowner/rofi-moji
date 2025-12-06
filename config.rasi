@@ -1,0 +1,68 @@
+* {
+    background-color: #1a1a1dff;
+    text-color: #ffffffff;
+    width: 40%;
+}
+
+window {
+    padding: 20px;
+    background-color: #1a1a1dff;
+}
+
+mainbox {
+    background-color: #1a1a1dff;
+}
+
+inputbar {
+    background-color: #1a1a1dff;
+    text-color: #ffffffff;
+    children: [prompt, entry];
+}
+
+prompt {
+    background-color: #1a1a1dff;
+    text-color: #ffffffff;
+}
+
+entry {
+    background-color: #1a1a1dff;
+    text-color: #ffffffff;
+    placeholder-color: #888888ff;
+}
+
+listview {
+    background-color: #1a1a1dff;
+}
+
+element {
+    background-color: #1a1a1dff;
+    text-color: #ffffffff;
+    spacing: 5px;
+}
+
+element normal.normal {
+    background-color: #1a1a1dff;
+    text-color: #ffffffff;
+}
+
+element alternate.normal {
+    background-color: #1a1a1dff;
+    text-color: #ffffffff;
+}
+
+element selected.normal {
+    background-color: #333333ff;
+    text-color: #ffffffff;
+}
+
+element-text {
+    background-color: inherit;
+    text-color: inherit;
+    highlight: #00ff00ff;
+    tab-stops: [50];
+}
+
+element-icon {
+    background-color: inherit;
+}
+
